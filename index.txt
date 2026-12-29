@@ -1,0 +1,22 @@
+Owl Security
+
+Dear Alex
+
+Looks like you forgot your password.
+
+Don't worry, we have sent you a link that will let you change your password.
+
+Use the button below to choose a new one.
+
+Click the link below before it expires in 30 minutes:
+
+Reset password:
+https://owl-security.pages.dev/reset?token=SAMPLE_TOKEN
+
+UNSUBSCRIBE: https://owl-security.pages.dev/unsubscribe
+PRIVACY POLICY: https://owl-security.pages.dev/privacy
+WEBSITE: https://owl-security.pages.dev/
+
+Support: hello@owl-security.com
+
+© 2026 Owl Security. All Rights Reserved.
